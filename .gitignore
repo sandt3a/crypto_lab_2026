@@ -1,4 +1,7 @@
 .claude/
+skill/
+__pycache__/
+
 *.pdf
 *.rar
 *.exe
